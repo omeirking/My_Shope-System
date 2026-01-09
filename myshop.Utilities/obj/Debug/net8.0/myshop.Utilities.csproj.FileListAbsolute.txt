@@ -1,0 +1,12 @@
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\bin\Debug\net8.0\myshop.Utilities.deps.json
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\bin\Debug\net8.0\myshop.Utilities.dll
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\bin\Debug\net8.0\myshop.Utilities.pdb
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.AssemblyInfoInputs.cache
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.AssemblyInfo.cs
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.csproj.CoreCompileInputs.cache
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.sourcelink.json
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.dll
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\refint\myshop.Utilities.dll
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\myshop.Utilities.pdb
+C:\Users\Bimo\myShope\Shoping.web\myshop.Utilities\obj\Debug\net8.0\ref\myshop.Utilities.dll

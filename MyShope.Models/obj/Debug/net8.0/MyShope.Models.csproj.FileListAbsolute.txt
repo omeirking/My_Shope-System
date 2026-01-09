@@ -1,0 +1,13 @@
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\bin\Debug\net8.0\MyShope.Models.deps.json
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\bin\Debug\net8.0\MyShope.Models.dll
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\bin\Debug\net8.0\MyShope.Models.pdb
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.AssemblyInfoInputs.cache
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.AssemblyInfo.cs
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.csproj.CoreCompileInputs.cache
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.sourcelink.json
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.dll
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\refint\MyShope.Models.dll
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.pdb
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\ref\MyShope.Models.dll
+C:\Users\Bimo\myShope\Shoping.web\MyShope.Models\obj\Debug\net8.0\MyShope.Models.csproj.AssemblyReference.cache
